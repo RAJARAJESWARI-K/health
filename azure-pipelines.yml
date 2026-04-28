@@ -6,7 +6,7 @@
 trigger:
 - main
 
-pool: devops2
+pool: health
   
 
 steps:
